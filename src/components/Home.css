@@ -1,0 +1,143 @@
+.main {
+  margin-left: 100px;
+}
+@media screen and (max-width: 1024px) {
+  .main {
+    margin-left: 0;
+  }
+}
+
+.home {
+  background: url("https://i.postimg.cc/T3xHCGST/home-bc.png");
+  background-size: cover;
+  background-position: center center;
+  height: 100vh;
+}
+.home-container {
+  position: relative;
+  height: 100%;
+  align-items: center;
+}
+.home-social {
+  position: absolute;
+  top: 1.8rem;
+  left: 0;
+  display: flex;
+  align-items: center;
+  column-gap: 3.5rem;
+}
+.home-social-follow {
+  font-weight: var(--font-medium);
+  position: relative;
+}
+.home-social-follow::after {
+  content: "";
+  position: absolute;
+  width: 1rem;
+  height: 2px;
+  background-color: var(--text-color);
+  right: -45%;
+  top: 50%;
+}
+.home-social-links {
+  display: inline-flex;
+  column-gap: 1rem;
+}
+.home-social-link {
+  font-size: 1.08rem;
+  color: var(--text-color);
+  transition: 0.4s;
+  display: inline-block;
+}
+.home-social-link:hover {
+  transform: translateY(0.25rem);
+}
+.home-img {
+  display: none;
+}
+.home-title {
+  font-size: var(--biggest-font-size);
+}
+.home-subtitle {
+  font-size: var(--h3-font-size);
+  font-weight: var(--font-medium);
+  margin-bottom: var(--mb075);
+}
+.home-description {
+  max-width: 450px;
+  margin-bottom: var(--mb2);
+}
+.my-info {
+  display: flex;
+  column-gap: 1.8rem;
+  position: absolute;
+  left: 0;
+  bottom: 1.8rem;
+}
+.info-item {
+  display: flex;
+  align-items: center;
+}
+.info-title,
+.info-subtitle {
+  font-size: var(--small-font-size);
+}
+.info-title {
+  font-weight: var(--font-medium);
+}
+.info-icon {
+  font-size: 1.8rem;
+  color: var(--skin-color);
+  margin-right: var(--mb075);
+}
+
+@media screen and (max-width: 576px) {
+  .home {
+    background-image: none;
+    height: initial;
+    align-items: initial;
+    padding: 7rem 0 2rem;
+  }
+  .home-container {
+    row-gap: 2rem;
+  }
+  .home-img {
+    display: block;
+    width: 250px;
+    justify-self: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .my-info {
+    display: none;
+  }
+  .home-social {
+    left: initial;
+    right: -1rem;
+    flex-direction: column;
+    row-gap: 3.5rem;
+  }
+  .home-social-follow {
+    font-size: var(--smaller-font-size);
+    transform: rotate(90deg);
+  }
+  .home-social-links {
+    flex-direction: column;
+    row-gap: 0.25rem;
+  }
+  .home-social-link {
+    font-size: var(--normal-font-size);
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .home-img {
+    width: 200px;
+  }
+  .home-title {
+    font-size: var(--h1-font-size);
+  }
+  .home-subtitle {
+    font-size: var(--normal-font-size);
+  }
+}
